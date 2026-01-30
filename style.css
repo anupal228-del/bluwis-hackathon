@@ -1,0 +1,134 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Montserrat', sans-serif;
+}
+
+html, body {
+  scroll-behavior: smooth;
+}
+
+nav {
+  position: fixed;
+  width: 100%;
+  padding: 1rem 8%;
+  display: flex;
+  justify-content: space-between;
+  background: rgba(255,255,255,0.9);
+  z-index: 100;
+}
+
+.logo {
+  font-weight: 700;
+  color: #0054A6;
+}
+
+.nav-links a {
+  margin-left: 2rem;
+  text-decoration: none;
+  color: #333;
+  font-size: 0.9rem;
+}
+
+.panel {
+  min-height: 100vh;
+  padding: 8rem 8%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.panel h1 {
+  font-size: 3rem;
+}
+
+.panel span {
+  color: #0054A6;
+}
+
+.panel p {
+  max-width: 600px;
+  margin-top: 1rem;
+  color: #555;
+}
+
+.dark {
+  background: #003366;
+  color: white;
+}
+
+.btn {
+  margin-top: 2rem;
+  display: inline-block;
+  padding: 0.8rem 2rem;
+  border: 2px solid #0054A6;
+  color: #0054A6;
+  text-decoration: none;
+  width: fit-content;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.card {
+  padding: 2rem;
+  background: white;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.dark .card {
+  background: rgba(255,255,255,0.1);
+}
+
+footer {
+  text-align: center;
+  padding: 2rem;
+  background: #003366;
+  color: #aaa;
+}
+
+@media (max-width: 900px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+  .panel h1 {
+    font-size: 2.2rem;
+  }
+}
+.timeline {
+  margin-top: 2rem;
+  display: grid;
+  gap: 1.2rem;
+}
+
+.step {
+  padding: 1.2rem 1.5rem;
+  border-left: 4px solid #0054A6;
+  background: #E8F1FA;
+  font-weight: 500;
+}
+.card {
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+.mode {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #0054A6;
+  color: white;
+  padding: .6rem 1.2rem;
+  font-size: .75rem;
+  letter-spacing: 1px;
+  z-index: 999;
+}
+
